@@ -124,7 +124,7 @@ Then open <http://localhost:8000> in your browser.
 | Right/middle-drag (or Shift + left-drag) | Pan the target |
 | `P` key | Toggle constellation guide lines |
 | Panel sliders | Sky axis and rotation, day/night brightness, humidity |
-| «نمایش فقط کرهٔ آسمان داخلی» button | Hide the main-sphere stars and both atmosphere spheres |
+| «نمایش فقط کرهٔ آسمان داخلی» button (show inner sky sphere only) | Hide the main-sphere stars and both atmosphere spheres |
 
 ### Project structure
 
