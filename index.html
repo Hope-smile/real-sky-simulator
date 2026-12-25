@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#030712">
+  <meta name="description" content="شبیه‌ساز آسمان واقعی برای ساخت بازی‌های نجومی — شب‌شناس">
+  <title>شب‌شناس — شبیه‌ساز آسمان واقعی برای ساخت بازی‌های نجومی</title>
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/hud.css">
+</head>
+<body>
+  <main id="app" aria-label="بازی شب‌شناس" aria-busy="true">
+    <canvas id="viewport" aria-label="صحنهٔ سه‌بعدی آسمان شب"></canvas>
+
+    <!-- ابزارهای بررسی کره‌های آسمان و کره‌های جوی؛ محتوای آن را js/ui/sky-tools.js می‌سازد. -->
+    <aside id="sky-tools" class="sky-tools" aria-label="ابزارهای بررسی کره‌های آسمان و کره‌های جوی"></aside>
+
+    <p id="fatal-error" class="fatal-error" role="alert" hidden></p>
+    <noscript>
+      <p class="fatal-error">برای اجرای بازی، جاوااسکریپت مرورگر باید فعال باشد.</p>
+    </noscript>
+  </main>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.min.js"
+      }
+    }
+  </script>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
